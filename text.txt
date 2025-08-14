@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.ui {
+  margin-bottom: 10px;
+  color: white;
+  text-align: left;
+  width: 800px;
+  margin: 0 auto;
+}
+
+.bar-label {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.bar {
+  width: 100%;
+  height: 20px;
+  background: #333;
+  border: 2px solid #666;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  transition: width 0.2s;
+}
+
+#hp { background: #e74c3c; } /* Red for health */
+#sp { background: #3498db; } /* Blue for stamina */
+
+.stage-label {
+  font-size: 20px;
+  color: #fff;
+  margin: 10px 0;
+}
+
+canvas {
+  border: 2px solid #444;
+  background: #000;
+}
+
+.controls {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #444;
+  color: #fff;
+  border: 2px solid #666;
+  border-radius: 5px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.controls button:active {
+  background: #666;
+}
